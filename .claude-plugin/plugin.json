@@ -1,7 +1,7 @@
 {
   "name": "cyvore",
-  "displayName": "ScanMySMS Connector",
-  "version": "0.1.1",
+  "displayName": "Cyvore",
+  "version": "0.1.2",
   "description": "Check suspicious messages and links with Cyvore from your AI assistant.",
   "author": {
     "name": "Cyvore"

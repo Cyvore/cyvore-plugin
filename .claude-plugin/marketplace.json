@@ -1,6 +1,6 @@
 {
   "name": "cyvore",
-  "description": "ScanMySMS Connector plugin for Claude",
+  "description": "Cyvore plugin for Claude",
   "owner": {
     "name": "Cyvore"
   },
