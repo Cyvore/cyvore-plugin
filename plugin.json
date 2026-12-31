@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cyvore",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Check suspicious messages and links with Cyvore from your AI assistant.",
   "author": {
     "name": "Cyvore"

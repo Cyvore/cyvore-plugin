@@ -1,6 +1,6 @@
 {
   "name": "cyvore",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Check suspicious messages and links with Cyvore from your AI assistant.",
   "mcpServers": {
     "cyvore": {
