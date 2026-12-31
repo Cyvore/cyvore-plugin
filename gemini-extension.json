@@ -1,0 +1,11 @@
+{
+  "name": "cyvore",
+  "version": "0.1.1",
+  "description": "Check suspicious messages and links with Cyvore from your AI assistant.",
+  "mcpServers": {
+    "cyvore": {
+      "type": "http",
+      "url": "https://bridge.cyvore.com/mcp"
+    }
+  }
+}

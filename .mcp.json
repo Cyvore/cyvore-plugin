@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cyvore": {
+      "type": "http",
+      "url": "https://bridge.cyvore.com/mcp"
+    }
+  }
+}

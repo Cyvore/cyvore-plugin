@@ -1,0 +1,15 @@
+{
+  "name": "cyvore",
+  "description": "ScanMySMS Connector plugin for Claude",
+  "owner": {
+    "name": "Cyvore"
+  },
+  "plugins": [
+    {
+      "name": "cyvore",
+      "description": "Check suspicious messages and links with Cyvore from your AI assistant.",
+      "source": "./",
+      "category": "security"
+    }
+  ]
+}

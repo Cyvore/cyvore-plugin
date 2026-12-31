@@ -1,0 +1,39 @@
+ScanMySMS Connector License
+
+Copyright (c) 2026 Cyvore Security Ltd. All rights reserved.
+
+1. Ownership. This plugin, including its skills, configuration, documentation
+   and icon (the "Plugin"), belongs to Cyvore Security Ltd ("Cyvore"). It is
+   licensed, not sold. Cyvore keeps every right that this license does not give.
+
+2. Your license. Cyvore gives you a limited, non-exclusive, non-transferable,
+   non-sublicensable, revocable license to install and run the Plugin,
+   unmodified, only to use Cyvore's services.
+
+3. Directories. Plugin directories, AI platforms and code hosts may host, copy,
+   scan, display and distribute the Plugin, unmodified and with this license, so
+   that people can find and install it.
+
+4. Restrictions. Except as sections 2 and 3 allow, or where the law gives you a
+   right that cannot be waived, you may not: (a) copy, modify, publish,
+   distribute, sublicense or sell the Plugin or any part of it; (b) use it to
+   build or offer another product or service; or (c) remove or change this
+   notice.
+
+5. Brand. This license gives no right to use the Cyvore or ScanMySMS names,
+   logos or icon, except as they appear in the unmodified Plugin.
+
+6. Terms of service. By using the Plugin you agree to the ScanMySMS terms, which
+   also govern this license, including its governing law and how disputes are
+   resolved: https://scanmysms.com/en/terms-conditions
+   If the two conflict about the Plugin's files, this license applies.
+
+7. Termination. This license ends automatically if you break it. You must then
+   stop using the Plugin and delete your copies.
+
+8. No warranty and no liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE
+   PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   AND CYVORE HAS NO LIABILITY ARISING FROM THE PLUGIN OR ITS USE. A scan result
+   is not a guarantee that a message or link is safe.
+
+Permission requests and questions: info@cyvore.com
