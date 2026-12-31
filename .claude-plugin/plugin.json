@@ -1,7 +1,7 @@
 {
   "name": "cyvore",
   "displayName": "Cyvore",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Check suspicious messages and links with Cyvore from your AI assistant.",
   "author": {
     "name": "Cyvore"
